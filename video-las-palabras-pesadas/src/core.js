@@ -68,7 +68,7 @@ function pass(material, target) { quad.material = material; renderer.setRenderTa
 // ── words, timings, shots
 export const SHOTS = [], WORDS = [];   // WORDS: {raw, cap, s, e, shot}
 export const cap = w => w.toLowerCase().replace(/[^\p{L}0-9'’\-$%]/gu, '').replace('’', "'");
-const disp = (raw, c) => (/^[A-Z][A-Z'!?\-]+[!?]*$/.test(raw.replace(/[.,;:]+$/, '')) ? raw.replace(/[.,;:]+$/, '') : c);
+const disp = (raw, c) => raw.replace(/^[^\p{L}0-9]+|[^\p{L}0-9]+$/gu, '') || c;   // keep the speaker's case (Gracias, 2.000), strip edge punctuation
 export function shot(def) { def.i = SHOTS.length; def.w0 = WORDS.length; for (const raw of def.line.trim().split(/\s+/)) { const c = cap(raw); if (c) WORDS.push({ raw, cap: c, disp: disp(raw, c), shot: def.i }); } def.w1 = WORDS.length; SHOTS.push(def); return def; }
 export const fullScript = () => SHOTS.map(s => s.line.trim()).join(' ');
 export let DURATION = 0;
@@ -88,10 +88,10 @@ export function finalize(timings) {
 function drawCaption(t, sh) {
   og.clearRect(0, 0, W, H); if (sh && sh.title && !Q.get('nocap')) drawTitle(sh.title, t - sh.s); let w = null; for (const x of WORDS) { if (x.s <= t + 1e-6) w = x; else break; }
   if (!w || Q.get('nocap') || (w.e !== undefined && t > w.e + 0.35 && w !== WORDS[WORDS.length - 1])) return;
-  og.font = '900 70px Montserrat'; og.textAlign = 'center'; og.textBaseline = 'alphabetic'; og.lineJoin = 'round';
-  const x = W / 2, y = H * 0.70;                       // caption centre sits 62.3% down the frame, every frame
-  og.shadowColor = 'rgba(0,0,0,0.6)'; og.shadowBlur = 8; og.shadowOffsetY = 3; og.strokeStyle = '#000'; og.lineWidth = 12; og.strokeText(w.disp || w.cap, x, y);
-  og.shadowColor = 'transparent'; og.fillStyle = '#ffe11a'; og.fillText(w.disp || w.cap, x, y);
+  og.font = '800 54px Montserrat'; og.textAlign = 'center'; og.textBaseline = 'alphabetic'; og.lineJoin = 'round';
+  const x = W / 2, y = H * 0.587 + 18;                       // caption centre sits 62.3% down the frame, every frame
+  og.shadowColor = 'rgba(0,0,0,0.6)'; og.shadowBlur = 8; og.shadowOffsetY = 3; og.strokeStyle = 'rgba(20,20,20,0.85)'; og.lineWidth = 7; og.strokeText(w.disp || w.cap, x, y);
+  og.shadowColor = 'transparent'; og.fillStyle = '#ffffff'; og.fillText(w.disp || w.cap, x, y);
 }
 
 // title card at the top of the frame (EL VIEJO MILLONARIO, UN MES DESPUÉS): pops in, white with a heavy black outline
