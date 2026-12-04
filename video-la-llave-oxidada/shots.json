@@ -1,0 +1,926 @@
+[
+ {
+  "i": 0,
+  "s": 0,
+  "e": 4,
+  "line": ""
+ },
+ {
+  "i": 1,
+  "s": 4,
+  "e": 6.88,
+  "line": "Episodio 1: La llave que no abría nada"
+ },
+ {
+  "i": 2,
+  "s": 6.88,
+  "e": 9.98,
+  "line": "En este pueblo, todos nacen con una llave colgada del cuello."
+ },
+ {
+  "i": 3,
+  "s": 9.98,
+  "e": 12.2,
+  "line": "Cada llave abre una sola puerta del pueblo."
+ },
+ {
+  "i": 4,
+  "s": 12.2,
+  "e": 15.2,
+  "line": "Y lo que hay detrás de esa puerta… decide toda tu vida."
+ },
+ {
+  "i": 5,
+  "s": 15.2,
+  "e": 18.3,
+  "line": "Hugo nació con una llave de oro. Su puerta era la del banco."
+ },
+ {
+  "i": 6,
+  "s": 18.3,
+  "e": 21.42,
+  "line": "A los diez años ya contaba monedas más rápido que el director."
+ },
+ {
+  "i": 7,
+  "s": 21.42,
+  "e": 24.52,
+  "line": "Lía nació con una llave azul. Su puerta era la de la biblioteca."
+ },
+ {
+  "i": 8,
+  "s": 24.52,
+  "e": 27.38,
+  "line": "Había leído todos los libros antes de cumplir doce años."
+ },
+ {
+  "i": 9,
+  "s": 27.38,
+  "e": 28.86,
+  "line": "¿Y yo? Me llamo Nico. Y mi llave…"
+ },
+ {
+  "i": 10,
+  "s": 28.86,
+  "e": 31.42,
+  "line": "era de hierro viejo, oxidada y torcida."
+ },
+ {
+  "i": 11,
+  "s": 31.42,
+  "e": 34.8,
+  "line": "El día de las puertas, todos los niños del pueblo hacen fila en la plaza."
+ },
+ {
+  "i": 12,
+  "s": 34.8,
+  "e": 37.84,
+  "line": "Uno por uno, prueban su llave en cada puerta hasta que una se abre."
+ },
+ {
+  "i": 13,
+  "s": 37.84,
+  "e": 41.32,
+  "line": "La llave de Hugo abrió el banco al primer intento. Todo el mundo aplaudió."
+ },
+ {
+  "i": 14,
+  "s": 41.32,
+  "e": 44.06,
+  "line": "La de Lía abrió la biblioteca. Su madre lloró de alegría."
+ },
+ {
+  "i": 15,
+  "s": 44.06,
+  "e": 45.2,
+  "line": "Entonces me tocó a mí."
+ },
+ {
+  "i": 16,
+  "s": 45.2,
+  "e": 46.62,
+  "line": "Probé la panadería. Nada."
+ },
+ {
+  "i": 17,
+  "s": 46.62,
+  "e": 47.9,
+  "line": "La herrería. Nada."
+ },
+ {
+  "i": 18,
+  "s": 47.9,
+  "e": 50.64,
+  "line": "El hospital, la escuela, el castillo… nada."
+ },
+ {
+  "i": 19,
+  "s": 50.64,
+  "e": 53.56,
+  "line": "Probé las ciento doce puertas del pueblo. Y ninguna se abrió."
+ },
+ {
+  "i": 20,
+  "s": 53.56,
+  "e": 57.12,
+  "line": "¡Una llave que no abre nada! gritó Hugo ¡Igual que tú! ¡No sirves para nada!"
+ },
+ {
+  "i": 21,
+  "s": 57.12,
+  "e": 59.6,
+  "line": "La gente se rió. Mi padre bajó la cabeza."
+ },
+ {
+  "i": 22,
+  "s": 59.6,
+  "e": 61.46,
+  "line": "Esa noche, nadie habló en la cena."
+ },
+ {
+  "i": 23,
+  "s": 61.46,
+  "e": 65.46,
+  "line": "Solo mi hermana pequeña, Ana, me pasó la mitad de su postre por debajo de la mesa."
+ },
+ {
+  "i": 24,
+  "s": 65.46,
+  "e": 67.82,
+  "line": "Era la única que todavía me miraba igual que antes."
+ },
+ {
+  "i": 25,
+  "s": 67.82,
+  "e": 71.14,
+  "line": "Desde ese día, en el pueblo me llamaban «el niño sin puerta»."
+ },
+ {
+  "i": 26,
+  "s": 71.14,
+  "e": 74.2,
+  "line": "Cada mañana, los demás niños entraban felices por sus puertas."
+ },
+ {
+  "i": 27,
+  "s": 74.2,
+  "e": 76.22,
+  "line": "Y yo me quedaba fuera, barriendo la plaza."
+ },
+ {
+  "i": 28,
+  "s": 76.22,
+  "e": 77.18,
+  "line": "Pasaron los años."
+ },
+ {
+  "i": 29,
+  "s": 77.18,
+  "e": 79.68,
+  "line": "Hugo se convirtió en el niño más rico de la escuela."
+ },
+ {
+  "i": 30,
+  "s": 79.68,
+  "e": 80.78,
+  "line": "Lía, en la más lista."
+ },
+ {
+  "i": 31,
+  "s": 80.78,
+  "e": 84.02,
+  "line": "Y yo… en el que barría las hojas que caían delante de sus puertas."
+ },
+ {
+  "i": 32,
+  "s": 84.02,
+  "e": 85.18,
+  "line": "Pero nunca tiré mi llave."
+ },
+ {
+  "i": 33,
+  "s": 85.18,
+  "e": 87.22,
+  "line": "Cada noche la miraba bajo la luz de la luna."
+ },
+ {
+  "i": 34,
+  "s": 87.22,
+  "e": 89.64,
+  "line": "Y una noche vi algo que nadie había visto nunca."
+ },
+ {
+  "i": 35,
+  "s": 89.64,
+  "e": 92.92,
+  "line": "En la llave había unas letras diminutas, casi borradas por el óxido."
+ },
+ {
+  "i": 36,
+  "s": 92.92,
+  "e": 95.02,
+  "line": "Decían: «Para la puerta que nadie recuerda»."
+ },
+ {
+  "i": 37,
+  "s": 95.02,
+  "e": 96.76,
+  "line": "Al día siguiente se la enseñé a Lía."
+ },
+ {
+  "i": 38,
+  "s": 96.76,
+  "e": 100.66,
+  "line": "Una puerta que nadie recuerda… dijo En la biblioteca hay un mapa antiguo del pueblo."
+ },
+ {
+  "i": 39,
+  "s": 100.66,
+  "e": 102.34,
+  "line": "Si existe otra puerta, estará ahí."
+ },
+ {
+  "i": 40,
+  "s": 102.34,
+  "e": 104.1,
+  "line": "Esa noche nos colamos en la biblioteca."
+ },
+ {
+  "i": 41,
+  "s": 104.1,
+  "e": 108,
+  "line": "Abrimos el mapa más viejo de todos, tan viejo que el papel crujía entre los dedos."
+ },
+ {
+  "i": 42,
+  "s": 108,
+  "e": 111.74,
+  "line": "Y allí estaba. Ciento trece puertas. Una más de las que había hoy en el pueblo."
+ },
+ {
+  "i": 43,
+  "s": 111.74,
+  "e": 114.22,
+  "line": "Estaba dibujada justo debajo de la torre del reloj."
+ },
+ {
+  "i": 44,
+  "s": 114.22,
+  "e": 118.2,
+  "line": "Pero alguien la había tachado con tinta negra. Y al lado había una firma: «El alcalde»."
+ },
+ {
+  "i": 45,
+  "s": 118.2,
+  "e": 120.46,
+  "line": "¿Por qué alguien querría borrar una puerta?"
+ },
+ {
+  "i": 46,
+  "s": 120.46,
+  "e": 124.46,
+  "line": "Episodio 2: La puerta bajo el reloj"
+ },
+ {
+  "i": 47,
+  "s": 124.46,
+  "e": 126.88,
+  "line": "La torre del reloj llevaba cuarenta años cerrada."
+ },
+ {
+  "i": 48,
+  "s": 126.88,
+  "e": 128.6,
+  "line": "Nadie subía. Nadie bajaba."
+ },
+ {
+  "i": 49,
+  "s": 128.6,
+  "e": 131.04,
+  "line": "El alcalde decía que estaba a punto de derrumbarse."
+ },
+ {
+  "i": 50,
+  "s": 131.04,
+  "e": 133.22,
+  "line": "A medianoche, Lía y yo saltamos la valla."
+ },
+ {
+  "i": 51,
+  "s": 133.22,
+  "e": 137.7,
+  "line": "Detrás de la torre, entre zarzas y piedras, encontramos una escalera que bajaba bajo tierra."
+ },
+ {
+  "i": 52,
+  "s": 137.7,
+  "e": 139.66,
+  "line": "Al final de la escalera había una puerta."
+ },
+ {
+  "i": 53,
+  "s": 139.66,
+  "e": 142.16,
+  "line": "Pequeña, de madera negra, cubierta de telarañas."
+ },
+ {
+  "i": 54,
+  "s": 142.16,
+  "e": 146.16,
+  "line": "Y tenía una cerradura de hierro viejo, oxidada y torcida. Igual que mi llave."
+ },
+ {
+  "i": 55,
+  "s": 146.16,
+  "e": 148.06,
+  "line": "Metí la llave. Me temblaban las manos."
+ },
+ {
+  "i": 56,
+  "s": 148.06,
+  "e": 149.4,
+  "line": "La llave giró sola. Clic."
+ },
+ {
+  "i": 57,
+  "s": 149.4,
+  "e": 152.2,
+  "line": "La puerta se abrió… y una luz dorada nos iluminó la cara."
+ },
+ {
+  "i": 58,
+  "s": 152.2,
+  "e": 153.68,
+  "line": "Dentro había un taller enorme."
+ },
+ {
+  "i": 59,
+  "s": 153.68,
+  "e": 158.78,
+  "line": "Mesas llenas de herramientas, montañas de metal y, en las paredes… miles de llaves colgadas."
+ },
+ {
+  "i": 60,
+  "s": 158.78,
+  "e": 163.74,
+  "line": "Llaves de oro, de plata, azules, rojas… Todas las llaves del pueblo habían salido de aquí."
+ },
+ {
+  "i": 61,
+  "s": 163.74,
+  "e": 167.98,
+  "line": "Cada llave tenía una etiqueta con un nombre. «Panadera». «Médico». «Capitán de barco»."
+ },
+ {
+  "i": 62,
+  "s": 167.98,
+  "e": 172.2,
+  "line": "Busqué entre los ganchos hasta que encontré uno vacío, oxidado, al fondo del taller."
+ },
+ {
+  "i": 63,
+  "s": 172.2,
+  "e": 174.74,
+  "line": "Debajo había una etiqueta con mi fecha de nacimiento."
+ },
+ {
+  "i": 64,
+  "s": 174.74,
+  "e": 177.54,
+  "line": "En el centro había una forja apagada y un libro abierto."
+ },
+ {
+  "i": 65,
+  "s": 177.54,
+  "e": 179.88,
+  "line": "Lía lo leyó en voz alta: «Aquí nacen las llaves."
+ },
+ {
+  "i": 66,
+  "s": 179.88,
+  "e": 184.36,
+  "line": "Cada llave sale del corazón de un niño. El cerrajero no elige la puerta. Solo la escucha»."
+ },
+ {
+  "i": 67,
+  "s": 184.36,
+  "e": 187.18,
+  "line": "Entonces las llaves no son suerte dije Alguien las hace."
+ },
+ {
+  "i": 68,
+  "s": 187.18,
+  "e": 193.38,
+  "line": "Seguimos leyendo. La última página era de hace cuarenta años. Decía: «El último cerrajero ha muerto. Su llave se perdió con él»."
+ },
+ {
+  "i": 69,
+  "s": 193.38,
+  "e": 198.76,
+  "line": "Y debajo, alguien había escrito con otra letra: «Ahora el taller es mío. Las mejores llaves serán para quien pueda pagarlas»."
+ },
+ {
+  "i": 70,
+  "s": 198.76,
+  "e": 201.52,
+  "line": "Lía se quedó blanca. Nico… es la letra del alcalde."
+ },
+ {
+  "i": 71,
+  "s": 201.52,
+  "e": 204.82,
+  "line": "De pronto oímos pasos en la escalera. Nos escondimos detrás de la forja."
+ },
+ {
+  "i": 72,
+  "s": 204.82,
+  "e": 208.66,
+  "line": "Entró el alcalde. Y detrás de él… Hugo y su padre, el hombre más rico del pueblo."
+ },
+ {
+  "i": 73,
+  "s": 208.66,
+  "e": 211.38,
+  "line": "El padre de Hugo dejó una bolsa de moneda sobre la mesa."
+ },
+ {
+  "i": 74,
+  "s": 211.38,
+  "e": 216.22,
+  "line": "Lo de siempre dijo Mi hijo pequeño nace la semana que viene. Quiero que también tenga una llave de oro."
+ },
+ {
+  "i": 75,
+  "s": 216.22,
+  "e": 222.54,
+  "line": "El alcalde sonrió, cogió una llave de oro de la pared y empezó a limarla con cuidado. Una puerta de oro para un niño de oro dijo."
+ },
+ {
+  "i": 76,
+  "s": 222.54,
+  "e": 226.04,
+  "line": "Entonces lo entendí todo. Las llaves ya no salían del corazón de los niños."
+ },
+ {
+  "i": 77,
+  "s": 226.04,
+  "e": 230.98,
+  "line": "El alcalde las vendía. Los ricos compraban las mejores puertas. Y los pobres recibían lo que sobraba."
+ },
+ {
+  "i": 78,
+  "s": 230.98,
+  "e": 235.46,
+  "line": "Y mi llave… mi llave era la única que él no había hecho. Era la llave perdida del último cerrajero."
+ },
+ {
+  "i": 79,
+  "s": 235.46,
+  "e": 239.012,
+  "line": "Hugo miró hacia la forja. Y por un segundo, nuestros ojos se cruzaron."
+ },
+ {
+  "i": 80,
+  "s": 239.012,
+  "e": 243.212,
+  "line": "Episodio 3: El niño sin puerta"
+ },
+ {
+  "i": 81,
+  "s": 243.212,
+  "e": 247.272,
+  "line": "Hugo no dijo nada. Salió del taller detrás de su padre, como si no me hubiera visto."
+ },
+ {
+  "i": 82,
+  "s": 247.272,
+  "e": 250.332,
+  "line": "Al día siguiente, se acercó a mí en la plaza mientras yo barría."
+ },
+ {
+  "i": 83,
+  "s": 250.332,
+  "e": 253.992,
+  "line": "Te vi anoche susurró No se lo he dicho a nadie. ¿Por qué no? le pregunté."
+ },
+ {
+  "i": 84,
+  "s": 253.992,
+  "e": 256.932,
+  "line": "Hugo miró su llave de oro. Porque yo nunca quise el banco."
+ },
+ {
+  "i": 85,
+  "s": 256.932,
+  "e": 259.692,
+  "line": "Yo quería la cocina del castillo. Quería ser cocinero."
+ },
+ {
+  "i": 86,
+  "s": 259.692,
+  "e": 262.332,
+  "line": "Pero mi padre pagó por el oro… y nadie me preguntó."
+ },
+ {
+  "i": 87,
+  "s": 262.332,
+  "e": 265.472,
+  "line": "Por primera vez, el niño más rico del pueblo parecía triste."
+ },
+ {
+  "i": 88,
+  "s": 265.472,
+  "e": 267.872,
+  "line": "Esa noche volví al taller. Esta vez, solo."
+ },
+ {
+  "i": 89,
+  "s": 267.872,
+  "e": 273.112,
+  "line": "Encendí la forja con las manos negras de carbón, abrí el libro del cerrajero y empecé a aprender."
+ },
+ {
+  "i": 90,
+  "s": 273.112,
+  "e": 278.032,
+  "line": "Durante semanas practiqué cada noche. Mis primeras llaves se doblaban. Las siguientes se rompían."
+ },
+ {
+  "i": 91,
+  "s": 278.032,
+  "e": 280.872,
+  "line": "Me quemé los dedos. Me dormí sobre la mesa más de una vez."
+ },
+ {
+  "i": 92,
+  "s": 280.872,
+  "e": 283.892,
+  "line": "Lía me traía libros sobre cerraduras escondidos bajo el abrigo."
+ },
+ {
+  "i": 93,
+  "s": 283.892,
+  "e": 290.832,
+  "line": "Y algunas noches, en la puerta del taller, aparecía una cesta con pan caliente. Nunca supe quién la dejaba. Pero el pan siempre estaba perfecto."
+ },
+ {
+  "i": 94,
+  "s": 290.832,
+  "e": 296.112,
+  "line": "Pero una noche, una llave pequeña de color verde empezó a brillar en mis manos. Olía a pan recién hecho."
+ },
+ {
+  "i": 95,
+  "s": 296.112,
+  "e": 298.532,
+  "line": "La guardé en el bolsillo. Ya sabía para quién era."
+ },
+ {
+  "i": 96,
+  "s": 298.532,
+  "e": 302.972,
+  "line": "Pero el alcalde no era tonto. Notó que la torre olía a humo. Notó que faltaban herramientas."
+ },
+ {
+  "i": 97,
+  "s": 302.972,
+  "e": 306.752,
+  "line": "Y una noche, cuando salí del taller, me estaba esperando en lo alto de la escalera."
+ },
+ {
+  "i": 98,
+  "s": 306.752,
+  "e": 312.252,
+  "line": "Así que el niño sin puerta encontró la única puerta que yo quería olvidar dijo, y sus ojos brillaron en la oscuridad."
+ },
+ {
+  "i": 99,
+  "s": 312.252,
+  "e": 315.072,
+  "line": "Me arrancó la llave del cuello y la levantó a la luz de la luna."
+ },
+ {
+  "i": 100,
+  "s": 315.072,
+  "e": 320.752,
+  "line": "Mañana, delante de todo el pueblo, diré que eres un ladrón. Te echarán para siempre. Y esta llave desaparecerá contigo."
+ },
+ {
+  "i": 101,
+  "s": 320.752,
+  "e": 322.952,
+  "line": "Me encerró en lo alto de la torre del reloj."
+ },
+ {
+  "i": 102,
+  "s": 322.952,
+  "e": 326.352,
+  "line": "Desde la ventana vi cómo tiraba mi llave al pozo de la plaza. Plop."
+ },
+ {
+  "i": 103,
+  "s": 326.352,
+  "e": 330.072,
+  "line": "Abajo, el pueblo dormía. Nadie sabía que sus puertas eran una mentira."
+ },
+ {
+  "i": 104,
+  "s": 330.072,
+  "e": 335.932,
+  "line": "Me senté en el suelo frío. Por primera vez, pensé que tal vez Hugo tenía razón. Que tal vez yo no servía para nada."
+ },
+ {
+  "i": 105,
+  "s": 335.932,
+  "e": 337.452,
+  "line": "Miré la luna por la ventana."
+ },
+ {
+  "i": 106,
+  "s": 337.452,
+  "e": 339.232,
+  "line": "Pensé en Ana y en su postre."
+ },
+ {
+  "i": 107,
+  "s": 339.232,
+  "e": 340.972,
+  "line": "En mi padre, con la cabeza baja."
+ },
+ {
+  "i": 108,
+  "s": 340.972,
+  "e": 344.152,
+  "line": "En todos los niños que mañana recibirían una llave que no era suya."
+ },
+ {
+  "i": 109,
+  "s": 344.152,
+  "e": 346.912,
+  "line": "Y entonces oí un ruido en la puerta de la torre. Clic."
+ },
+ {
+  "i": 110,
+  "s": 346.912,
+  "e": 349.568,
+  "line": "Era Hugo. Con su llave de oro… y una cuerda."
+ },
+ {
+  "i": 111,
+  "s": 349.568,
+  "e": 353.828,
+  "line": "Episodio 4: La puerta número ciento trece"
+ },
+ {
+  "i": 112,
+  "s": 353.828,
+  "e": 355.408,
+  "line": "¿Cómo has abierto? le pregunté."
+ },
+ {
+  "i": 113,
+  "s": 355.408,
+  "e": 361.048,
+  "line": "Mi llave abre el banco dijo Hugo Y en el banco, el alcalde guarda copias de todas las llaves de la torre."
+ },
+ {
+  "i": 114,
+  "s": 361.048,
+  "e": 362.268,
+  "line": "Bajamos por la cuerda."
+ },
+ {
+  "i": 115,
+  "s": 362.268,
+  "e": 364.628,
+  "line": "Lía nos esperaba junto al pozo con una linterna."
+ },
+ {
+  "i": 116,
+  "s": 364.628,
+  "e": 367.908,
+  "line": "Tu llave está ahí abajo dijo Y mañana es el día de las puertas."
+ },
+ {
+  "i": 117,
+  "s": 367.908,
+  "e": 370.368,
+  "line": "Me ataron la cuerda a la cintura y bajé al pozo."
+ },
+ {
+  "i": 118,
+  "s": 370.368,
+  "e": 377.068,
+  "line": "El agua estaba helada. Arriba, la luz de la linterna se hacía cada vez más pequeña. La cuerda crujía. Algo frío me rozó la pierna."
+ },
+ {
+  "i": 119,
+  "s": 377.068,
+  "e": 381.348,
+  "line": "Contuve la respiración y metí la mano en el agua, una vez, y otra, y otra."
+ },
+ {
+  "i": 120,
+  "s": 381.348,
+  "e": 386.568,
+  "line": "Busqué en la oscuridad hasta que mis dedos tocaron algo de hierro viejo, oxidado y torcido. Mi llave."
+ },
+ {
+  "i": 121,
+  "s": 386.568,
+  "e": 390.968,
+  "line": "A la mañana siguiente, la plaza estaba llena. Los niños nuevos hacían fila con sus llaves."
+ },
+ {
+  "i": 122,
+  "s": 390.968,
+  "e": 392.428,
+  "line": "El alcalde subió al escenario."
+ },
+ {
+  "i": 123,
+  "s": 392.428,
+  "e": 398.308,
+  "line": "¡Vecinos! gritó Antes de empezar, tengo algo que contaros. El niño sin puerta es un ladrón. ¡Tiene que irse del pueblo!"
+ },
+ {
+  "i": 124,
+  "s": 398.308,
+  "e": 401.428,
+  "line": "Todos se giraron hacia mí. Mi padre me miró sin entender nada."
+ },
+ {
+  "i": 125,
+  "s": 401.428,
+  "e": 402.928,
+  "line": "Pero esta vez no bajé la cabeza."
+ },
+ {
+  "i": 126,
+  "s": 402.928,
+  "e": 408.428,
+  "line": "Es verdad que no tengo puerta dije Porque mi puerta es la número ciento trece. La que el alcalde tachó del mapa."
+ },
+ {
+  "i": 127,
+  "s": 408.428,
+  "e": 411.948,
+  "line": "Lía levantó el mapa antiguo. La gente empezó a murmurar."
+ },
+ {
+  "i": 128,
+  "s": 411.948,
+  "e": 413.648,
+  "line": "¡Mentiras! gritó el alcalde."
+ },
+ {
+  "i": 129,
+  "s": 413.648,
+  "e": 415.388,
+  "line": "Entonces Hugo subió al escenario."
+ },
+ {
+  "i": 130,
+  "s": 415.388,
+  "e": 420.928,
+  "line": "No son mentiras dijo Yo lo vi. Mi padre le paga al alcalde por las llaves de oro. Mi llave… la compraron."
+ },
+ {
+  "i": 131,
+  "s": 420.928,
+  "e": 423.488,
+  "line": "El silencio cayó sobre la plaza como una piedra."
+ },
+ {
+  "i": 132,
+  "s": 423.488,
+  "e": 426.888,
+  "line": "Llevé a todo el pueblo hasta la torre del reloj. Bajamos la escalera."
+ },
+ {
+  "i": 133,
+  "s": 426.888,
+  "e": 429.608,
+  "line": "Metí mi llave en la puerta número ciento trece. Clic."
+ },
+ {
+  "i": 134,
+  "s": 429.608,
+  "e": 432.568,
+  "line": "Y cuando la luz dorada salió del taller, todos vieron la verdad:"
+ },
+ {
+  "i": 135,
+  "s": 432.568,
+  "e": 437.428,
+  "line": "las miles de llaves colgadas, las bolsas de monedas y el libro del cerrajero con la letra del alcalde."
+ },
+ {
+  "i": 136,
+  "s": 437.428,
+  "e": 442.788,
+  "line": "El alcalde intentó huir por la escalera. Pero cuando llegó a la puerta del taller, su propia llave ya no giraba."
+ },
+ {
+  "i": 137,
+  "s": 442.788,
+  "e": 446.448,
+  "line": "La cerradura se había oxidado de golpe, como si la torre supiera quién era."
+ },
+ {
+  "i": 138,
+  "s": 446.448,
+  "e": 451.368,
+  "line": "Ese mismo día, el alcalde perdió su llave. Y la puerta del ayuntamiento nunca más se abrió para él."
+ },
+ {
+  "i": 139,
+  "s": 451.368,
+  "e": 458.048,
+  "line": "Mi padre se abrió paso entre la gente y me abrazó delante de todo el pueblo. Perdóname, hijo dijo Nunca debí bajar la cabeza."
+ },
+ {
+  "i": 140,
+  "s": 458.048,
+  "e": 461.628,
+  "line": "Pero el pueblo tenía un problema. Sin cerrajero, nunca habría llaves nuevas."
+ },
+ {
+  "i": 141,
+  "s": 461.628,
+  "e": 465.768,
+  "line": "Entonces, la mujer más anciana del pueblo se acercó a mí y miró mi llave oxidada."
+ },
+ {
+  "i": 142,
+  "s": 465.768,
+  "e": 472.248,
+  "line": "Ahora lo entiendo dijo Tu llave nunca abrió ninguna puerta del pueblo… porque tu puerta no era un lugar. Tu puerta era un oficio."
+ },
+ {
+  "i": 143,
+  "s": 472.248,
+  "e": 474.708,
+  "line": "Desde ese día, yo soy el cerrajero del pueblo."
+ },
+ {
+  "i": 144,
+  "s": 474.708,
+  "e": 478.808,
+  "line": "Y lo primero que hice fue sacar del bolsillo aquella llave verde. Se la di a Hugo."
+ },
+ {
+  "i": 145,
+  "s": 478.808,
+  "e": 480.908,
+  "line": "Él la probó en la cocina del castillo. Clic."
+ },
+ {
+  "i": 146,
+  "s": 480.908,
+  "e": 483.268,
+  "line": "Hugo no había sonreído así en toda su vida."
+ },
+ {
+  "i": 147,
+  "s": 483.268,
+  "e": 489.585,
+  "line": "Ahora, cada niño que nace recibe una llave hecha de su propio corazón. Nadie puede comprarla. Nadie puede cambiarla."
+ },
+ {
+  "i": 148,
+  "s": 489.585,
+  "e": 496.845,
+  "line": "El hijo pequeño del hombre más rico nació esa misma semana. Su llave no era de oro. Era de madera, y abría la puerta del jardín del castillo."
+ },
+ {
+  "i": 149,
+  "s": 496.845,
+  "e": 500.145,
+  "line": "Y su padre, por primera vez, aplaudió igual que todos los demás."
+ },
+ {
+  "i": 150,
+  "s": 500.145,
+  "e": 502.225,
+  "line": "Pero hay algo que todavía no os he contado."
+ },
+ {
+  "i": 151,
+  "s": 502.225,
+  "e": 507.505,
+  "line": "Anoche, mientras trabajaba en la forja, una llave empezó a brillar sola. Una llave negra… que yo no había hecho."
+ },
+ {
+  "i": 152,
+  "s": 507.505,
+  "e": 511.205,
+  "line": "Y en ella había unas letras diminutas: «Para la puerta del otro lado del río»."
+ },
+ {
+  "i": 153,
+  "s": 511.205,
+  "e": 516.025,
+  "line": "¿Qué crees que hay detrás de esa puerta? Dímelo en los comentarios."
+ }
+]
