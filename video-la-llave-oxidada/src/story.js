@@ -101,6 +101,17 @@ async function build() {
   // ═════════ COLD OPEN: logo ═════════
   shot({ line: '', set: S.I, logo: true, sfx: [['boom', 0.6, 1.0], ['magic', 0.1, 0.6]], cam: { pos: [0, 9, 20], look: [0, 9, 0], fov: 40, blur: 0, push: 0.1 } });
 
+  if (new URLSearchParams(location.search).has('thumb')) {
+    // four vertical thumbnail panels (rendered 16:9, subject centred, cropped to the middle quarter)
+    shot({ line: '', set: S.B, lead: 3.2, cam: { pos: [3, 5.4, 5.5], look: [3, 5.4, -3], fov: 38, blur: 0.2, push: 0 },
+      act: (lt, c) => { const a = nico(S.B).reset().place(3, -2.6, 0).size(0.95).setFace('wow'); a.head.rotation.x = -0.25; bigKey.visible = true; bigKey.rotation.set(0, 0.25, 0); bigKey.position.set(3, 6.4, -1.4); SP(S.B).at(0.45, [3, 4, -1.4], 0.7); } });
+    shot({ line: '', set: S.SD, lead: 2.4, cam: { pos: [0.3, 6.6, 1.5], look: [0.3, 4.2, -12], fov: 50, blur: 0.1, push: 0 },
+      act: () => { S.SD.open(1); [lia(S.SD), nico(S.SD)].forEach((a, i) => { a.reset().place(-0.7 + i * 2, -8.6, PI + (i ? 0.15 : -0.15)).size(0.95); }); nico(S.SD).key.visible = false; } });
+    shot({ line: '', set: S.TB, lead: 1.6, cam: { pos: [0.9, 5.0, -0.6], look: [0.9, 6.3, 4.2], fov: 60, blur: 0, push: 0 },
+      act: () => { const m = mayor(S.TB).reset().place(0, 4.2, PI).setFace('evil'); const k = hold(m, 'rustkey'); k.scale.setScalar(1.8); m.pose({ aR: [165, -28] }); } });
+    shot({ line: '', set: WF, lead: 0.8, cam: { pos: [5.5, 5.8, 7.5], look: [5.5, 5.6, -1], fov: 46, blur: 0.15, push: 0 },
+      act: () => { WF.setForge(0.3); blackKey.visible = true; blackKey.rotation.set(0, 0.3, 0); blackKey.scale.setScalar(1.9); blackKey.position.set(5.5, 7.4, -1.6); bkL.intensity = 140; bkL.position.set(5.5, 7, 1); const n = nico(WF).reset().place(5.5, 1.6, 0.5).size(0.95).setFace('wow'); n.head.rotation.x = -0.35; } });
+  }
   // ═════════ EPISODIO 1 ═════════
   shot({ line: L(0, 7), set: V, ep: { n: 'EPISODIO 1', title: 'LA LLAVE QUE NO ABRÍA NADA' }, sfx: [['whoosh', 0, 0.6], ['boom', 0.4, 0.8]], cam: { pos: [-30, 40, 70], look: [0, 6, 0], fov: 48, blur: 0, push: 0.02, to: { pos: [20, 30, 60] }, ease: 'lin' },
     act: (lt, c) => { crowd(V, c, 12, 0, 10, null, 12); } });
