@@ -3,8 +3,9 @@
 import * as THREE from 'three';
 import { clamp, lerp, remap, E, PRE } from './util.js';
 
-export const W = 1920, H = 1080, FPS = 30;
 const Q = new URLSearchParams(location.search);
+export const VERT = Q.has('vert');                          // ?vert=1 renders 9:16 (1080x1920) for the centred-vertical YouTube layout
+export const W = VERT ? 1080 : 1920, H = VERT ? 1920 : 1080, FPS = 30;
 const SCALE = parseFloat(Q.get('scale') || '1');          // ?scale=0.5 for fast drafts
 export const canvas = document.getElementById('c');
 canvas.width = W * SCALE; canvas.height = H * SCALE;
@@ -88,9 +89,9 @@ export function finalize(timings) {
 function drawCaption(t, sh) {
   og.clearRect(0, 0, W, H); if (sh && sh.title && !Q.get('nocap')) drawTitle(sh.title, t - sh.s); if (sh && sh.card && !Q.get('nocap')) drawCard(sh.card, t - sh.s); if (sh && sh.ep && !Q.get('nocap')) drawEpisode(sh.ep, t - sh.s, sh.d); if (sh && sh.logo && !Q.get('nocap')) drawLogo(t - sh.s, sh.d); if (sh && (sh.ep || sh.logo || sh.nocap)) return; let w = null; for (const x of WORDS) { if (x.s <= t + 1e-6) w = x; else break; }
   if (!w || Q.get('nocap') || (w.e !== undefined && t > w.e + 0.35 && w !== WORDS[WORDS.length - 1])) return;
-  const txt = w.disp.toLocaleUpperCase('es'); let size = 74; og.font = `900 ${size}px Montserrat`; while (og.measureText(txt).width > W * 0.6 && size > 40) { size -= 4; og.font = `900 ${size}px Montserrat`; }
+  const txt = w.disp.toLocaleUpperCase('es'); let size = VERT ? 96 : 74; og.font = `900 ${size}px Montserrat`; while (og.measureText(txt).width > W * (VERT ? 0.86 : 0.6) && size > 40) { size -= 4; og.font = `900 ${size}px Montserrat`; }
   og.textAlign = 'center'; og.textBaseline = 'alphabetic'; og.lineJoin = 'round';
-  const x = W / 2, y = H * 0.88;                        // gold word, heavy dark outline, a little below the middle
+  const x = W / 2, y = H * (VERT ? 0.74 : 0.88);                        // gold word, heavy dark outline, a little below the middle
   og.shadowColor = 'rgba(0,0,0,0.6)'; og.shadowBlur = 10; og.shadowOffsetY = 4; og.strokeStyle = '#1b1206'; og.lineWidth = 13; og.strokeText(txt, x, y);
   og.shadowColor = 'transparent'; const gr = og.createLinearGradient(0, y - size * 0.75, 0, y); gr.addColorStop(0, '#fff6b0'); gr.addColorStop(0.5, '#ffd84a'); gr.addColorStop(1, '#f2a91a'); og.fillStyle = gr; og.fillText(txt, x, y);
 }
@@ -107,7 +108,7 @@ function drawTitle(text, lt) {
 function drawCard(text, lt) {
   const k = Math.min(1, lt / 0.14), sc = 0.7 + 0.3 * k; const parts = text.split(/[{}]/);
   og.save(); og.translate(W / 2, H * 0.12); og.scale(sc, sc); og.font = '900 58px Montserrat'; og.textBaseline = 'middle';
-  const ws = parts.map(p => og.measureText(p).width), tw = ws.reduce((a, b) => a + b, 0), pw = tw + 60, ph = 96;
+  const ws = parts.map(p => og.measureText(p).width), tw = ws.reduce((a, b) => a + b, 0), pw = tw + 60, ph = 96; const fit = Math.min(1, W * 0.94 / pw); og.scale(fit, fit);
   og.fillStyle = '#ffffff'; og.strokeStyle = '#111'; og.lineWidth = 7; og.beginPath(); og.roundRect(-pw / 2, -ph / 2, pw, ph, 18); og.fill(); og.stroke();
   let x = -tw / 2; parts.forEach((p, i) => { og.fillStyle = i % 2 ? '#e8243a' : '#111'; og.textAlign = 'left'; og.fillText(p, x, 3); x += ws[i]; }); og.restore();
 }
@@ -135,7 +136,7 @@ function drawEpisode(ep, lt, d) {
 function drawLogo(lt, d) {
   const out = 1 - ease((lt - (d - 0.4)) / 0.4), k = ease((lt - 0.6) / 0.7), a = k * out; if (a <= 0) return;
   og.save(); og.globalAlpha = a; og.textAlign = 'center'; og.textBaseline = 'middle'; og.lineJoin = 'round';
-  og.translate(W / 2, H * 0.74); const sc = 0.8 + 0.2 * k; og.scale(sc, sc);
+  og.translate(W / 2, H * 0.74); const sc = (VERT ? 0.68 : 1) * (0.8 + 0.2 * k); og.scale(sc, sc);
   og.font = '900 132px Montserrat'; og.shadowColor = 'rgba(0,0,0,0.8)'; og.shadowBlur = 24; og.strokeStyle = '#1a0c04'; og.lineWidth = 20; og.strokeText('LA LLAVE OXIDADA', 0, 0); og.shadowColor = 'transparent';
   const g = og.createLinearGradient(0, -60, 0, 60); g.addColorStop(0, '#ffd38a'); g.addColorStop(0.5, '#e07a2a'); g.addColorStop(1, '#8a3a12'); og.fillStyle = g; og.fillText('LA LLAVE OXIDADA', 0, 0);
   og.globalAlpha = a * ease((lt - 1.3) / 0.5); og.font = '800 40px Montserrat'; og.fillStyle = '#fff3d6'; og.strokeStyle = '#000'; og.lineWidth = 8; og.strokeText('UNA HISTORIA EN 4 EPISODIOS', 0, 104); og.fillText('UNA HISTORIA EN 4 EPISODIOS', 0, 104);

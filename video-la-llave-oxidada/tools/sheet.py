@@ -2,7 +2,7 @@
 import sys
 from PIL import Image, ImageDraw
 out, cols, fs = sys.argv[1], int(sys.argv[2]), sys.argv[3:]
-w, h = (360, 640) if "V" in __import__("os").environ else (480, 270); rows = (len(fs) + cols - 1) // cols
+w, h = (270, 480) if "V" in __import__("os").environ else (480, 270); rows = (len(fs) + cols - 1) // cols
 im = Image.new('RGB', (cols * w, rows * h)); d = ImageDraw.Draw(im)
 for k, f in enumerate(fs):
     x, y = (k % cols) * w, (k // cols) * h
