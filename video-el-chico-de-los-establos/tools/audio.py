@@ -70,7 +70,7 @@ for t, name, gain in (json.load(open('sfx.json')) if os.path.exists('sfx.json') 
     if name in SFX: x = SFX[name](); i = int(max(0, t) * SR); m = min(len(x), n - i); sfx[i:i + m] += x[:max(m, 0)] * gain
 # duck the bed under the voice, then set levels relative to the voice: bed about 22 dB under, effects about 9 dB under
 e = smooth(np.abs(vo), int(0.12 * SR)); duck = 1 - 0.45 * np.clip(e / (e.max() * 0.25 + 1e-9), 0, 1)
-vr = rms(vo[np.abs(vo) > 0.01]); music *= (10 ** ((vr - 22 - rms(music)) / 20)) if np.abs(music).max() > 0 else 0; music *= duck
+vr = rms(vo[np.abs(vo) > 0.01]); music *= (10 ** ((vr - float(os.environ.get('BED_DB', 22)) - rms(music)) / 20)) if np.abs(music).max() > 0 else 0; music *= duck
 if np.abs(sfx).max() > 0: sfx *= 10 ** ((vr - 9 - rms(sfx[np.abs(sfx) > 1e-4])) / 20)
 mix = vo + music + sfx; fade = int(0.05 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
 save('audio/mix.wav', mix * 0.8)
